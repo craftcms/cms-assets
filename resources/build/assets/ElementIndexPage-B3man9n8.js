@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-BHQ-mIb2.js";export{e as default};
