@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-NfdA_WpA.js";export{e as default};
