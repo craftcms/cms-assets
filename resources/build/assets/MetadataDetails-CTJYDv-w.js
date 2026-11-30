@@ -1,0 +1,1 @@
+import{t as e}from"./MetadataDetails-DkJVcB11.js";export{e as default};

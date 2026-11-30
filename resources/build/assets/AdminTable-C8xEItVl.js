@@ -1,1 +1,0 @@
-import{t as e}from"./AdminTable-CR8Cokn-.js";export{e as default};
