@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-DMq_mlpf.js";export{e as default};

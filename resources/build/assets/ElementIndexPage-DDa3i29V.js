@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-CRxhe_Vi.js";export{e as default};
