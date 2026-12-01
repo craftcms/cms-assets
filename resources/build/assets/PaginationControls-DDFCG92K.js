@@ -1,0 +1,1 @@
+import{t as e}from"./PaginationControls-B31jThFX.js";export{e as default};

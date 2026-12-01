@@ -1,0 +1,1 @@
+import{t as e}from"./MetadataDetails-CR-p-mR_.js";export{e as default};

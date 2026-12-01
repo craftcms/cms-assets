@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-DZOEIYfq.js";export{e as default};
