@@ -1,0 +1,1 @@
+import{t as e}from"./MetadataDetails-BGIarKfM.js";export{e as default};
