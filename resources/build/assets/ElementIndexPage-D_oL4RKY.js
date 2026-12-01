@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-BJNH_ITm.js";export{e as default};
