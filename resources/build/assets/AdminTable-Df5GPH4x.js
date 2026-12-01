@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-B3StKIDq.js";export{e as default};
