@@ -1,1 +1,0 @@
-import{t as e}from"./ElementIndexPage-CFPxmL1n.js";export{e as default};
