@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-Bav_r8HL.js";export{e as default};
