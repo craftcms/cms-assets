@@ -1,0 +1,1 @@
+import{t as e}from"./EmbeddedElementIndex-BNQoXi3Y.js";export{e as default};
