@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-BPO4oVp8.js";export{e as default};
