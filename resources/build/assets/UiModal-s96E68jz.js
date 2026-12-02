@@ -1,0 +1,1 @@
+import{t as e}from"./UiModal-BHZwBN53.js";export{e as default};

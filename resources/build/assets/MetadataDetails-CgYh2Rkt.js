@@ -1,0 +1,1 @@
+import{t as e}from"./MetadataDetails-BOkDdwlc.js";export{e as default};
