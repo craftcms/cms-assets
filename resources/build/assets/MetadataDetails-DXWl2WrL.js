@@ -1,1 +1,0 @@
-import{t as e}from"./MetadataDetails-CFxE2l66.js";export{e as default};
