@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-CBYt_I96.js";export{e as default};
