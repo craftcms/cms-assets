@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-Cv6_XkPv.js";export{e as default};
