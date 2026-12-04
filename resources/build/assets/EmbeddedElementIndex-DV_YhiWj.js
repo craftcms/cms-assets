@@ -1,0 +1,1 @@
+import{t as e}from"./EmbeddedElementIndex-DT3fIfte.js";export{e as default};
