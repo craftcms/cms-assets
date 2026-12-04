@@ -1,1 +1,0 @@
-import{t as e}from"./MetadataDetails-DJK8wHfY.js";export{e as default};

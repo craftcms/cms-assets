@@ -1,1 +1,0 @@
-import{t as e}from"./EmbeddedElementIndex-G6W48Ndk.js";export{e as default};
