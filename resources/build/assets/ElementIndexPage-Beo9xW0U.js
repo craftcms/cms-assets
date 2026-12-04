@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-DVac-zfF.js";export{e as default};

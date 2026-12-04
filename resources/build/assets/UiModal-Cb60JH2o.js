@@ -1,0 +1,1 @@
+import{t as e}from"./UiModal-VTjwjF90.js";export{e as default};

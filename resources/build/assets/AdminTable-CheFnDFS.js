@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-CxyEIO25.js";export{e as default};
