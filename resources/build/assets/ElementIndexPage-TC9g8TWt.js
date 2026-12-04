@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-DyELOlEY.js";export{e as default};
