@@ -1,0 +1,1 @@
+import{t as e}from"./MetadataDetails-CJfRN4In.js";export{e as default};
