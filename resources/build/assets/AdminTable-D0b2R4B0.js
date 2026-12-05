@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-BpKa_6zm.js";export{e as default};

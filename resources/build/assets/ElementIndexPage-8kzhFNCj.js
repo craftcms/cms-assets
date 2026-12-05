@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-Bcozuxad.js";export{e as default};
