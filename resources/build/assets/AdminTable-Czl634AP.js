@@ -1,1 +1,0 @@
-import{t as e}from"./AdminTable-CptB_TGY.js";export{e as default};
