@@ -1,1 +1,0 @@
-import{t as e}from"./ElementList-rbY7HVTm.js";export{e as default};

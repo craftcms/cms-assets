@@ -1,0 +1,1 @@
+import{t as e}from"./PaginationControls-BEAu0R5R.js";export{e as default};
