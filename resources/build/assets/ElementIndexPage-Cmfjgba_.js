@@ -1,0 +1,1 @@
+import{t as e}from"./ElementIndexPage-Bay6T_gu.js";export{e as default};
