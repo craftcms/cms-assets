@@ -1,0 +1,1 @@
+export{t as default}from"./TableControl-CoeSp_L4.js";
