@@ -1,0 +1,1 @@
+import{t as e}from"./AdminTable-fEZ9jv9n.js";export{e as default};
