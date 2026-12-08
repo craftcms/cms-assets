@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-D-4vTvVi.js";
