@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-BnDiFLW0.js";
