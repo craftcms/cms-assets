@@ -1,0 +1,1 @@
+import{o as e}from"./translate.ts-DZIDTobM.js";import{U as t,cr as n,nt as r}from"./vue.esm-bundler-lWR-joT2.js";import"./cp-BrEGxnD_.js";var i=r({__name:`Date`,props:{value:{}},setup(r){let i=r,a=t(()=>e(i.value));return(e,t)=>n(a.value)}});export{i as t};

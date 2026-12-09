@@ -1,0 +1,1 @@
+export{t as default}from"./EmbeddedElementIndex-BoBq_e1y.js";

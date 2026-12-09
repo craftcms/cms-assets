@@ -1,0 +1,1 @@
+export{t as default}from"./MetadataDetails-DG9g_qFB.js";
