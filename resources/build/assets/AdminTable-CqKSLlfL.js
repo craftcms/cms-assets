@@ -1,0 +1,1 @@
+export{t as default}from"./AdminTable-Co90z8tk.js";

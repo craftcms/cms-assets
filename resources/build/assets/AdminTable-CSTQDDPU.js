@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-Ccby4Pt4.js";
