@@ -1,0 +1,1 @@
+export{t as default}from"./EmbeddedElementIndex-BYLXh5NX.js";
