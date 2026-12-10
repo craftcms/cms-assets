@@ -1,1 +1,0 @@
-export{t as default}from"./DataTable-DZmJati4.js";

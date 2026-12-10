@@ -1,0 +1,1 @@
+import{n as e}from"./open-asset-image-editor-V7wQF8jo.js";import{t}from"./craft-global-BuDWoP0R.js";t({openAssetImageEditor:e});
