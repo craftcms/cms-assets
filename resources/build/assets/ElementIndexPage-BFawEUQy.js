@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-CFfOIxj8.js";
