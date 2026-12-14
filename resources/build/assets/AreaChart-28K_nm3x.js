@@ -1,1 +1,0 @@
-export{t as default}from"./AreaChart-BixpVan2.js";

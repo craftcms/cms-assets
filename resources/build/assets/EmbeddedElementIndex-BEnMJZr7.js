@@ -1,0 +1,1 @@
+export{t as default}from"./EmbeddedElementIndex-BEq4RDmC.js";

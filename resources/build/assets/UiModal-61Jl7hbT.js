@@ -1,0 +1,1 @@
+export{t as default}from"./UiModal-D_NIR-cu.js";
