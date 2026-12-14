@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-CsSo_tLE.js";
