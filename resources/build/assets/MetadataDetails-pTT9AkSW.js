@@ -1,0 +1,1 @@
+export{t as default}from"./MetadataDetails-CZgKX8n_.js";

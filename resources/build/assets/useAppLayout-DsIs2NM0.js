@@ -1,0 +1,1 @@
+import{_n as e}from"./vue.esm-bundler-lWR-joT2.js";import{d as t}from"./dist-0rv3PBRw.js";import{h as n}from"./screen-CAm2v8j9.js";function r(r){let i=r instanceof Function?r:()=>r,a=n(),o=a?e=>a.set(e):e=>t(e);e(()=>o(i()))}export{r as t};
