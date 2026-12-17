@@ -1,1 +1,0 @@
-export{t as default}from"./DeleteButton-BoPMdl-D.js";

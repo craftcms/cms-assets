@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-C17t4y_B.js";
