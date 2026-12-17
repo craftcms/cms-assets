@@ -1,0 +1,1 @@
+export{t as default}from"./UiModal-B_KelM6z.js";
