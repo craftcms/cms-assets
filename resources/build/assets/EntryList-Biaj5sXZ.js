@@ -1,1 +1,0 @@
-export{t as default}from"./EntryList-D7zqA4TB.js";
