@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-DA2cIQN4.js";
