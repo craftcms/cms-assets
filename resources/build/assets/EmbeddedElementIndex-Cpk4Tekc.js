@@ -1,0 +1,1 @@
+export{t as default}from"./EmbeddedElementIndex-C-2DraLf.js";

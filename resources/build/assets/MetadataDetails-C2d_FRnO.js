@@ -1,0 +1,1 @@
+export{t as default}from"./MetadataDetails-BpIl8Gz5.js";
