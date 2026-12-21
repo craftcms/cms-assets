@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-5eqFv9G1.js";
