@@ -1,0 +1,1 @@
+export{t as default}from"./AdminTable-CDiRUc93.js";
