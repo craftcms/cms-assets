@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-wR3ALW-S.js";
