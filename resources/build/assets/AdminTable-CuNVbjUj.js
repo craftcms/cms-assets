@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-0xieq-gs.js";
