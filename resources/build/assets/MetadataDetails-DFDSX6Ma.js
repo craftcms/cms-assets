@@ -1,1 +1,0 @@
-export{t as default}from"./MetadataDetails-B3pncaCb.js";

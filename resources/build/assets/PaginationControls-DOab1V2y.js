@@ -1,0 +1,1 @@
+export{t as default}from"./PaginationControls-DRCaiV_t.js";
