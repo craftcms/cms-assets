@@ -1,1 +1,0 @@
-export{t as default}from"./AdminTable-Dm13dy-c.js";
