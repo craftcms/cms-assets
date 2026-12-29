@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-Dk45AY_6.js";
