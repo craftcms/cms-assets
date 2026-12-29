@@ -1,1 +1,0 @@
-export{t as default}from"./ElementIndexPage-BuiXy8LN.js";

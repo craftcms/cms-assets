@@ -1,1 +1,0 @@
-export{t as default}from"./Ui-D7P-RoTc.js";

@@ -1,1 +1,0 @@
-export{t as default}from"./MetadataDetails-7Wn3iNQR.js";
