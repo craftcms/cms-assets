@@ -1662,12 +1662,8 @@
       "assets/SparklineStat-OrgDBHxp.css"
     ]
   },
-  "_TableControl-BDhd0wei.css": {
-    "file": "assets/TableControl-BDhd0wei.css",
-    "src": "_TableControl-BDhd0wei.css"
-  },
-  "_TableControl-C-Dk7bS7.js": {
-    "file": "assets/TableControl-C-Dk7bS7.js",
+  "_TableControl-BKlLLzR6.js": {
+    "file": "assets/TableControl-BKlLLzR6.js",
     "name": "TableControl",
     "imports": [
       "_vue.esm-bundler-lWR-joT2.js",
@@ -1688,8 +1684,12 @@
       "__plugin-vue_export-helper-BDNMzG2s.js"
     ],
     "css": [
-      "assets/TableControl-BDhd0wei.css"
+      "assets/TableControl-DX8dDk4G.css"
     ]
+  },
+  "_TableControl-DX8dDk4G.css": {
+    "file": "assets/TableControl-DX8dDk4G.css",
+    "src": "_TableControl-DX8dDk4G.css"
   },
   "_Text-BPf9CvJy.js": {
     "file": "assets/Text-BPf9CvJy.js",
@@ -2177,8 +2177,16 @@
       "_notification-CpuoJNt0.js"
     ]
   },
-  "_cp-9qU86zgq.js": {
-    "file": "assets/cp-9qU86zgq.js",
+  "_cp-B7UthJ6b.js": {
+    "file": "assets/cp-B7UthJ6b.js",
+    "name": "cp",
+    "imports": [
+      "_wayfinder-Byp9MxZi.js",
+      "_utilities-DdWhI9h6.js"
+    ]
+  },
+  "_cp-DVTw3Ls-.js": {
+    "file": "assets/cp-DVTw3Ls-.js",
     "name": "cp",
     "imports": [
       "_dist-0rv3PBRw.js",
@@ -2198,7 +2206,7 @@
       "_clipboard-DNV24Esj.js",
       "_view-state-sync-THdEnSFq.js",
       "_element-instances-d4QWQboq.js",
-      "_cp-app-DJ7b-t8o.js",
+      "_cp-app-Bs6K9x1W.js",
       "_announcer-ynXj6mid.js",
       "_elevated-session-BgZCnry9.js",
       "_broadcast-BzFidTn7.js",
@@ -2213,14 +2221,6 @@
     ],
     "css": [
       "assets/cp-DiREhtxd.css"
-    ]
-  },
-  "_cp-B7UthJ6b.js": {
-    "file": "assets/cp-B7UthJ6b.js",
-    "name": "cp",
-    "imports": [
-      "_wayfinder-Byp9MxZi.js",
-      "_utilities-DdWhI9h6.js"
     ]
   },
   "_cp-DiREhtxd.css": {
@@ -2254,8 +2254,8 @@
     "file": "assets/cp-app-B0g3SlP-.css",
     "src": "_cp-app-B0g3SlP-.css"
   },
-  "_cp-app-DJ7b-t8o.js": {
-    "file": "assets/cp-app-DJ7b-t8o.js",
+  "_cp-app-Bs6K9x1W.js": {
+    "file": "assets/cp-app-Bs6K9x1W.js",
     "name": "cp-app",
     "imports": [
       "_cp-DjWKjr8l.js",
@@ -4707,12 +4707,12 @@
     ]
   },
   "resources/js/bootstrap/cp.ts": {
-    "file": "assets/cp-vQqjYZW9.js",
+    "file": "assets/cp-DQeKr_o3.js",
     "name": "cp",
     "src": "resources/js/bootstrap/cp.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_cp-9qU86zgq.js"
+      "_cp-DVTw3Ls-.js"
     ]
   },
   "resources/js/common/components/ActionMenu.vue": {
@@ -5036,14 +5036,14 @@
     ]
   },
   "resources/js/cp.ts": {
-    "file": "assets/cp-CqwYQP0R.js",
+    "file": "assets/cp-C-ngqNSc.js",
     "name": "cp",
     "src": "resources/js/cp.ts",
     "isEntry": true,
     "imports": [
       "_asset-select-input-Bz1Qor7j.js",
       "_cp-DjWKjr8l.js",
-      "_cp-9qU86zgq.js",
+      "_cp-DVTw3Ls-.js",
       "_actionClient-DlCWcHgA-D2DBT7F1.js",
       "_deletion-blockers-modal-CTdsb2s3.js",
       "_cp-global-sidebar-qbzowVLA.js",
@@ -5099,7 +5099,7 @@
     ]
   },
   "resources/js/legacy.ts": {
-    "file": "assets/legacy-CTSkcfLD.js",
+    "file": "assets/legacy-LY1YTgZK.js",
     "name": "legacy",
     "src": "resources/js/legacy.ts",
     "isEntry": true,
@@ -5924,7 +5924,7 @@
     ]
   },
   "resources/js/modules/ui/TableColumnsControl.vue": {
-    "file": "assets/TableColumnsControl-DxhCxGse.js",
+    "file": "assets/TableColumnsControl-B-RC7MOK.js",
     "name": "TableColumnsControl",
     "src": "resources/js/modules/ui/TableColumnsControl.vue",
     "isDynamicEntry": true,
@@ -5933,7 +5933,7 @@
       "_button.ts-Bsb93EET.js",
       "_translate.ts-DZIDTobM.js",
       "_UiNodeList-Ba2LCzT7.js",
-      "_TableControl-C-Dk7bS7.js",
+      "_TableControl-BKlLLzR6.js",
       "_runtime-DaYwW6Gu.js",
       "_context-DBLambZ5.js",
       "_columnSettingsSlideout-BCJ5wJme.js",
@@ -5948,12 +5948,12 @@
     ]
   },
   "resources/js/modules/ui/TableControl.vue": {
-    "file": "assets/TableControl-edAFaCZD.js",
+    "file": "assets/TableControl-Bkj8KWyx.js",
     "name": "TableControl",
     "src": "resources/js/modules/ui/TableControl.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_TableControl-C-Dk7bS7.js"
+      "_TableControl-BKlLLzR6.js"
     ]
   },
   "resources/js/modules/ui/UiModal.vue": {
@@ -7598,7 +7598,7 @@
     ]
   },
   "yii2-adapter/resources/js/cp-compat.ts": {
-    "file": "assets/cp-compat-DAk_bafS.js",
+    "file": "assets/cp-compat-B6hms_Ga.js",
     "name": "cp-compat",
     "src": "yii2-adapter/resources/js/cp-compat.ts",
     "isEntry": true,
@@ -7650,7 +7650,7 @@
       "_confirm-dialog.ts-DFun4r5g.js",
       "_legacy-ui-DO8bFifx.js",
       "_field-errors-DzBMMPoh.js",
-      "_cp-app-DJ7b-t8o.js",
+      "_cp-app-Bs6K9x1W.js",
       "_useSlideout-Dz65PQ1F.js",
       "_upload-request-DY0sdZG5.js",
       "_vue.esm-bundler-lWR-joT2.js",
