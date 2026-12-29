@@ -1,0 +1,1 @@
+export{t as default}from"./UiModal-BUCAnjl4.js";

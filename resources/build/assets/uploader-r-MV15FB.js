@@ -1,1 +1,0 @@
-export{t as Uploader}from"./uploader-BwoxpWu5.js";
