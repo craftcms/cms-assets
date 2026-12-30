@@ -1,0 +1,1 @@
+import{l as e}from"./cp-BqoRztY0.js";import{u as t}from"./AppLayout-ABn9bHv1.js";function n(n){return e({autofocus:t(),...n})}export{n as t};

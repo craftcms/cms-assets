@@ -1,0 +1,1 @@
+export{t as default}from"./UiModal-BdyA7O0c.js";
