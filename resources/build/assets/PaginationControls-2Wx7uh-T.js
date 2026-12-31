@@ -1,1 +1,0 @@
-export{t as default}from"./PaginationControls-CML9ls_J.js";
