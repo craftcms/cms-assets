@@ -1,0 +1,1 @@
+export{t as default}from"./AdminTable-CL0vMCc2.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./Ui-BO2RDPCn.js";
