@@ -1,1 +1,0 @@
-export{t as default}from"./UiModal-BDM_CObC.js";
