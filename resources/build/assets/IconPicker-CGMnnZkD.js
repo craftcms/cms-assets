@@ -1,1 +1,0 @@
-export{t as default}from"./IconPicker-XFIDqfd4.js";
